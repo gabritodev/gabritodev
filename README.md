@@ -2,6 +2,7 @@
 **``Desenvolvedor de Software em formação``**
 
 Sou Gabriel Brito dos Santos, tenho 17 anos e sou de São Paulo. Atualmente estudo na ETEC de São Sebastião, no 3º ano do Ensino Médio integrado ao Ensino Técnico em Desenvolvimento de Sistemas. Vivencio a tecnologia desde os meus 5 anos e sou aficionado pela criação de sistemas de modo geral, softwares, jogos e soluções para a sociedade. 
+
 ---
 
 ## Tecnologias
